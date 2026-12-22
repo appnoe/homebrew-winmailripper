@@ -1,6 +1,6 @@
 cask "winmailripper" do
-  version "1.0.0"
-  sha256 "da195260d7c2efa4410c56e9373fa50a16ca8e455490ae84f95b2c06e9e811ef"
+  version "1.0.1"
+  sha256 "ca10ca35af0aa8fbbcbabeaacc04183f04d897b701d13974cf06b49e36c22e6b"
 
   url "https://github.com/appnoe/homebrew-winmailripper/releases/download/v#{version}/WinmailRipper-#{version}.dmg",
       verified: "github.com/appnoe/homebrew-winmailripper/"

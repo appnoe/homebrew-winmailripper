@@ -3,6 +3,24 @@
     <channel>
         <title>WinmailRipper</title>
         <item>
+            <title>1.0.1</title>
+            <pubDate>Tue, 22 Dec 2026 19:10:53 +0100</pubDate>
+            <link>https://github.com/appnoe/homebrew-winmailripper</link>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Behoben</h3>
+<ul>
+<li>Angehängte Termine und E-Mails ohne Text und Anhänge verschwinden nicht mehr ohne Hinweis.</li>
+<li>Umlaute in Nachrichtentexten im HTML-Format werden richtig angezeigt, auch wenn nur Outlook den Zeichensatz angibt.</li>
+<li>Zeilenumbrüche oder Leerzeichen am Dateiende führen nicht mehr zur Warnung, die Datei sei beschädigt.</li>
+<li>Die Anzeige „Wird ausgepackt …“ bleibt sichtbar, bis alle geöffneten Dateien geladen sind.</li>
+<li>Sehr ungewöhnliche Dateinamen können keine unsichtbaren Dateien mehr erzeugen.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/appnoe/homebrew-winmailripper/releases/download/v1.0.1/WinmailRipper-1.0.1.dmg" length="1584347" type="application/octet-stream" sparkle:edSignature="hQhUTsHcJEOWZ5LZDtmUe8iyRBGNC9OMiAE8E9RcInYVuOWkOJQwpTSojLgvT2iM387oEDvNqV/E6nGtBYBlCQ=="/>
+        </item>
+        <item>
             <title>1.0.0</title>
             <pubDate>Tue, 22 Dec 2026 15:30:23 +0100</pubDate>
             <link>https://github.com/appnoe/homebrew-winmailripper</link>
