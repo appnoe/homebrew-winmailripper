@@ -14,7 +14,7 @@
 <li><code>winmail.dat</code>-Dateien öffnen, auch mehrere gleichzeitig, und die enthaltenen Dokumente als Karten mit Seitenvorschau ansehen.</li>
 <li>Dokumente einzeln oder gemeinsam sichern. Vorhandene Dateien werden nie überschrieben.</li>
 <li>Angehängte E-Mails und Nachrichtentexte (HTML, RTF, Text) mit auspacken.</li>
-<li>Automatische Updates, abschaltbar in den Einstellungen. [Unreleased]: https://github.com/appnoe/WinmailRipper/compare/v1.0.0...HEAD [1.0.0]: https://github.com/appnoe/WinmailRipper/releases/tag/v1.0.0</li>
+<li>Automatische Updates, abschaltbar in den Einstellungen.</li>
 </ul>
 ]]></description>
             <enclosure url="https://github.com/appnoe/homebrew-winmailripper/releases/download/v1.0.0/WinmailRipper-1.0.0.dmg" length="1572339" type="application/octet-stream" sparkle:edSignature="QyD/cbgOPyoLAgcmEbC10RFCE4i95fX/UFO8eShkBHv7aXTZF+Dwdpw+wC/aMsRSqfbVk4mBqN8DOYvzoQI5AQ=="/>
